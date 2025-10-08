@@ -20,6 +20,7 @@ Pour compiler l'exécutable `ppmviewer`, placez-vous dans le répertoire `src/` 
 ```bash
 cd src/
 make
+```
 
 ### Exécution
 pour lancer l'application, exécutez la commande suivante dans le répertoire `src/` :
